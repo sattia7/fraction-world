@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Fraction World</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+    <nav class="top-nav">
+        <div class="user-info">
+            <span id="nav-avatar" class="nav-avatar"></span>
+            <span id="nav-name" class="nav-name">Explorer</span>
+        </div>
+        <div class="progress-container">
+            <div class="level-text">Level <span id="level-val">1</span></div>
+            <div class="xp-bar-bg">
+                <div id="xp-bar-fill" class="xp-bar-fill"></div>
+            </div>
+            <div class="xp-text"><span id="xp-val">0</span> / <span id="xp-next">100</span> XP</div>
+        </div>
+        <a href="teacher.html" class="btn-teacher">Teacher Portal</a>
+    </nav>
+
+    <div class="container">
+        <header class="dashboard-header">
+            <h1>Your Learning Map</h1>
+            <p>Choose a challenge to earn XP and badges!</p>
+        </header>
+
+        <div class="game-grid">
+            <div class="game-card" data-game="pizza">
+                <div class="card-icon">🍕</div>
+                <h3>Pizza Builder</h3>
+                <p>Build the target fraction using slices!</p>
+                <div class="card-footer">
+                    <span class="stars" id="pizza-stars">☆☆☆</span>
+                    <button class="btn-play">Play</button>
+                </div>
+            </div>
+            <div class="game-card" data-game="compare">
+                <div class="card-icon">⚖️</div>
+                <h3>Compare-O-Matic</h3>
+                <p>Which fraction is bigger? Pick the winner!</p>
+                <div class="card-footer">
+                    <span class="stars" id="compare-stars">☆☆☆</span>
+                    <button class="btn-play">Play</button>
+                </div>
+            </div>
+            <div class="game-card" data-game="quiz">
+                <div class="card-icon">📝</div>
+                <h3>Fraction Quiz</h3>
+                <p>Add fractions together to solve the puzzle!</p>
+                <div class="card-footer">
+                    <span class="stars" id="quiz-stars">☆☆☆</span>
+                    <button class="btn-play">Play</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="badges-section">
+            <h2>My Badges</h2>
+            <div id="badges-container" class="badges-grid">
+                <!-- Badges injected by JS -->
+            </div>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

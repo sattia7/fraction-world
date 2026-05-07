@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraction World - Welcome!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="landing-page">
+    <div class="container">
+        <div class="hero-card">
+            <div class="logo-container">
+                <div class="fraction-icon">1/2</div>
+                <h1>Fraction World</h1>
+            </div>
+            <p class="tagline">Adventure into the world of parts and wholes!</p>
+
+            <div id="profile-setup" class="setup-box">
+                <h3>Create Your Explorer Profile</h3>
+                <div class="input-group">
+                    <input type="text" id="student-name" placeholder="Enter your name..." maxlength="15">
+                </div>
+                <div class="avatar-selection">
+                    <p>Pick your avatar:</p>
+                    <div class="avatars">
+                        <div class="avatar-option selected" data-avatar="🦁">🦁</div>
+                        <div class="avatar-option" data-avatar="🐼">🐼</div>
+                        <div class="avatar-option" data-avatar="🐨">🐨</div>
+                        <div class="avatar-option" data-avatar="🐸">🐸</div>
+                    </div>
+                </div>
+                <button id="start-btn" class="btn-primary">Start Adventure!</button>
+            </div>
+
+            <div id="existing-profile" class="setup-box hidden">
+                <h3 id="welcome-back">Welcome back, Explorer!</h3>
+                <button id="enter-dashboard-btn" class="btn-primary">Go to Dashboard</button>
+                <button id="switch-profile-btn" class="btn-secondary">Change Profile</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

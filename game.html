@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Room - Fraction World</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="game-page">
+    <div class="game-nav">
+        <a href="dashboard.html" class="btn-back">⬅ Back to Map</a>
+        <div class="game-info">
+            <span id="game-title">Game</span>
+            <div class="score-pill">Score: <span id="current-score">0</span></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="game-area" class="game-container">
+            <!-- Game content injected here -->
+        </div>
+
+        <div id="game-overlay" class="overlay hidden">
+            <div class="modal">
+                <h2 id="modal-title">Great Job!</h2>
+                <div class="star-rating" id="modal-stars"></div>
+                <p id="modal-msg">You earned 50 XP!</p>
+                <button id="modal-btn" class="btn-primary">Continue</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
